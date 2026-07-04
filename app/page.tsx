@@ -115,17 +115,6 @@ export default function Home() {
         <DashboardPreview />
       </section>
 
-      <section className="border-t border-indigo-100">
-        <div className="mx-auto max-w-5xl px-6 py-16">
-          <h2 className="text-center text-sm font-medium uppercase tracking-wide text-zinc-500">
-            Ils me font confiance
-          </h2>
-          <div className="mt-6 flex items-center justify-center gap-8 text-sm text-zinc-400">
-            À compléter au fil des premières missions
-          </div>
-        </div>
-      </section>
-
       <section className="border-t border-indigo-100 bg-gradient-to-b from-white to-indigo-50/60">
         <div className="mx-auto max-w-5xl px-6 py-16">
           <h2 className="text-center text-2xl font-semibold tracking-tight text-zinc-900">
